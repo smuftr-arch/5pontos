@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="at1/at1.csproj" />
+  <Project Path="at10/at10.csproj" Id="7a754f13-b778-45d9-be06-bbd4501e114c" />
+  <Project Path="at2/at2.csproj" />
+  <Project Path="at3/at3.csproj" Id="4924f5e7-8813-4d2f-91ce-adb85da5f4d2" />
+  <Project Path="at4/at4.csproj" Id="de0f36b9-dca7-4e38-9b6a-7e7b01fc81ed" />
+  <Project Path="at5/at5.csproj" Id="e2444a26-0715-437f-a079-054f0ac53b4d" />
+  <Project Path="at6/at6.csproj" Id="f3c5e6e8-1f13-4aae-b8ac-e38c40d9c173" />
+  <Project Path="at7/at7.csproj" Id="ff24aa4f-772d-4d34-85d1-dccdec1ccb5d" />
+  <Project Path="at8/at8.csproj" Id="26627f8e-8cb3-40c8-9fd3-9c90a289db09" />
+  <Project Path="at9/at9.csproj" Id="bc50280b-d586-4157-bce5-500c2f685b50" />
+</Solution>
